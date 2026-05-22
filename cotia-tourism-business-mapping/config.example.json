@@ -1,0 +1,5 @@
+{
+    "input_file": "path/to/input_file.csv",
+    "output_file_name": "cotia_tourism_businesses",
+    "target_municipality_code": 6361
+}
