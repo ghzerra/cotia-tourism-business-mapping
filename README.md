@@ -1,30 +1,73 @@
 # Cotia Tourism Business Mapping
 
-This project maps tourism-related businesses using Brazil's public CNPJ dataset, with a focus on Cotia and nearby municipalities.
+This project maps tourism-related businesses using Brazil’s public CNPJ dataset, with a focus on Cotia and selected municipalities.
+
+The repository was designed to organize the workflow for downloading, filtering, and structuring business data based on municipality codes and tourism-related CNAE classifications.
+
+---
 
 ## Overview
 
-The workflow is based on public company data, municipality reference codes, and tourism-related CNAE classifications.  
-The main goal is to identify and structure tourism-related businesses for analysis, inventory support, and future monitoring.
+The main goal of this project is to identify and structure tourism-related businesses using official public data sources.
 
-## Main objectives
+It combines:
+- public CNPJ data from Receita Federal;
+- municipality code references;
+- tourism-related CNAE filtering logic;
+- structured processing steps using Python notebooks.
 
-- Download and organize public CNPJ company data
-- Filter businesses by municipality
-- Filter businesses by tourism-related CNAE codes
-- Generate structured outputs for analysis
+This project is part of a broader data portfolio focused on tourism-related analytics and data organization in Cotia.
 
-## Data sources
+---
+
+## Objective
+
+The objective of this repository is to:
+
+- download public CNPJ business data;
+- process and organize company records;
+- filter businesses by municipality;
+- identify tourism-related companies based on CNAE classifications;
+- generate structured datasets for analysis, inventory support, and monitoring.
+
+---
+
+## Data Sources
+
+The project uses public reference sources, including:
 
 - Receita Federal open CNPJ data
-- Municipality code references
-- Tourism CNAE reference file
+- Receita Federal CNPJ data layout documentation
+- Dados.gov.br CNPJ dataset reference
+- municipality code references
+- tourism CNAE reference file
 
-See `docs/sources_and_notes.md` for the source links and notes used in the project.
+Additional notes and source references are available in:
 
-## Repository structure
+---
 
-```text
+## Workflow
+
+The project is organized into two main steps:
+
+### 1. Download and organize public CNPJ data
+Notebook:
+
+notebooks/01_download_cnpj_data.ipynb
+
+
+### 2. Filter tourism-related businesses
+Notebook:
+
+notebooks/02_filter_tourism_businesses.ipynb
+
+
+The workflow is designed to support data collection, processing, filtering, and output generation in a structured way.
+
+---
+
+## Repository Structure
+
 cotia-tourism-business-mapping/
 ├── README.md
 ├── .gitignore
@@ -34,33 +77,95 @@ cotia-tourism-business-mapping/
 │   ├── 01_download_cnpj_data.ipynb
 │   └── 02_filter_tourism_businesses.ipynb
 ├── data/
-│   ├── reference/
-│   │   ├── tourism_cnae_reference.xlsx
-│   │   └── municipalities_reference.csv
-│   ├── sample/
-│   └── outputs/
-├── docs/
-│   └── sources_and_notes.md
-└── images/
-```
+│   └── reference/
+└── docs/
+    └── sources_and_notes.md
 
-## Tools and technologies
+### Structure description
+
+- **README.md** → project overview and usage instructions  
+- **.gitignore** → ignored local/temp files  
+- **requirements.txt** → project dependencies  
+- **config.example.json** → example configuration file  
+- **notebooks/** → main processing notebooks  
+- **data/reference/** → support files and references used in filtering  
+- **docs/** → notes and documentation  
+
+---
+
+## Tools and Technologies
 
 - Python
 - Pandas
-- Requests
-- Excel
-- ETL
-- Public CNPJ data
+- SQL concepts
+- APIs / public data access
+- Web-based public data references
+- Excel support files
+- ETL logic
+- Data filtering and structuring
+
+---
+
+## How to Run
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/ghzerra/cotia-tourism-business-mapping.git
+cd cotia-tourism-business-mapping
+```
+
+### 2. Install dependencies
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Review configuration
+If necessary, use the example configuration file as a reference:
+
+config.example.json
+
+Create your own local configuration file if needed.
+
+### 4. Run the notebooks in order
+Start with:
+
+notebooks/01_download_cnpj_data.ipynb
+
+
+Then continue with:
+
+
+notebooks/02_filter_tourism_businesses.ipynb
+
+
+---
+
+## Testing and Outputs
+
+This repository does **not** include published final outputs or example datasets.
+
+The intention is for the workflow to be executed directly by the user, allowing tests and output generation based on their own run configuration and processing choices.
+
+If you want to explore the project, the recommended approach is to:
+- review the documentation;
+- inspect the support files;
+- run the notebooks locally;
+- generate your own outputs.
+
+---
 
 ## Notes
 
-- Large raw datasets were intentionally not included in this repository.
-- `config.json` was replaced by `config.example.json` to avoid uploading local configuration.
-- Output samples can be added later as the project is refined.
+- This repository focuses on the **workflow and project structure**, rather than publishing ready-made results.
+- Some folders are intentionally kept as placeholders for future expansion.
+- Local configuration, temporary files, and raw large datasets should remain outside version control.
+
+---
 
 ## Author
 
 **Guilherme Horácio**  
-GitHub: https://github.com/ghzerra  
-LinkedIn: https://www.linkedin.com/in/guilherme-horacio/
+Data professional focused on analytics, automation, and data-driven solutions.
+
+- LinkedIn: https://www.linkedin.com/in/guilherme-horacio/
+- GitHub: https://github.com/ghzerra
