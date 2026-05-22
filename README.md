@@ -44,6 +44,10 @@ The project uses public reference sources, including:
 
 Additional notes and source references are available in:
 
+```text
+docs/sources_and_notes.md
+```
+
 ---
 
 ## Workflow
@@ -52,15 +56,15 @@ The project is organized into two main steps:
 
 ### 1. Download and organize public CNPJ data
 Notebook:
-
+```text
 notebooks/01_download_cnpj_data.ipynb
-
+```
 
 ### 2. Filter tourism-related businesses
 Notebook:
-
+```text
 notebooks/02_filter_tourism_businesses.ipynb
-
+```
 
 The workflow is designed to support data collection, processing, filtering, and output generation in a structured way.
 
@@ -68,6 +72,7 @@ The workflow is designed to support data collection, processing, filtering, and 
 
 ## Repository Structure
 
+```text
 cotia-tourism-business-mapping/
 ├── README.md
 ├── .gitignore
@@ -80,6 +85,7 @@ cotia-tourism-business-mapping/
 │   └── reference/
 └── docs/
     └── sources_and_notes.md
+```
 
 ### Structure description
 
@@ -122,21 +128,24 @@ pip install -r requirements.txt
 ### 3. Review configuration
 If necessary, use the example configuration file as a reference:
 
+```text
 config.example.json
+```
 
 Create your own local configuration file if needed.
 
 ### 4. Run the notebooks in order
 Start with:
 
+```text
 notebooks/01_download_cnpj_data.ipynb
-
+```
 
 Then continue with:
 
-
+```text
 notebooks/02_filter_tourism_businesses.ipynb
-
+```
 
 ---
 
